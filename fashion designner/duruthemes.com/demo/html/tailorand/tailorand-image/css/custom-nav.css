@@ -1,0 +1,101 @@
+/* Custom Navigation Hover Effects */
+
+/* Navigation link base styles */
+.navbar-nav .nav-item .nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 10px 15px;
+}
+
+/* Hover effect for navigation links */
+.navbar-nav .nav-item .nav-link:hover {
+    color: #c9a961 !important;
+    transform: translateY(-2px);
+}
+
+/* Active state for current page */
+.navbar-nav .nav-item .nav-link.active {
+    color: #c9a961 !important;
+    font-weight: 500;
+}
+
+/* Underline animation on hover */
+.navbar-nav .nav-item .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 5px;
+    left: 50%;
+    background-color: #c9a961;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar-nav .nav-item .nav-link:hover::after {
+    width: 80%;
+}
+
+/* Active page underline */
+.navbar-nav .nav-item .nav-link.active::after {
+    width: 80%;
+}
+
+/* Smooth background highlight on hover */
+.navbar-nav .nav-item .nav-link:hover {
+    background-color: rgba(201, 169, 97, 0.1);
+    border-radius: 4px;
+}
+
+/* Transparent Services Background */
+.services .owl-theme .item .caption {
+    background: transparent !important;
+    /* Fully transparent background */
+    padding: 30px;
+    border-radius: 5px;
+}
+
+/* Override existing layout classes for seamles fit */
+.services .owl-theme .item.right {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    width: 100% !important;
+    margin: 0 !important;
+}
+
+/* Reset specific padding classes */
+.services .owl-theme .item .caption.padding-left {
+    padding-left: 0 !important;
+    /* Remove built-in left padding */
+    padding: 20px 50px !important;
+    /* Add balanced padding */
+}
+
+.services .owl-theme .item .caption .title {
+    color: #c9a961 !important;
+    /* Gold title for contrast */
+    font-size: 30px !important;
+    margin-bottom: 20px !important;
+}
+
+.services .owl-theme .item .caption p {
+    color: #fff !important;
+    /* White text for readability */
+}
+
+/* Hide inner images and center text for Services */
+.services .owl-theme .item figure {
+    display: none !important;
+}
+
+.services .owl-theme .item .caption {
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 auto;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+}

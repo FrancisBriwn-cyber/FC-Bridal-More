@@ -1,0 +1,76 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 19 Jan 2026 12:44:56 at https://duruthemes.com/demo/html/FC Bridals & More/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+FC Bridals & More
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://duruthemes.com/demo/html/tailorand/ -O1 "C:\Users\Dell\OneDrive\Desktop\fashion\fashion designner" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+
+
+Information, Warnings and Errors reported for this mirror:
+
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,FC Bridals & MoreFC Bridals & MoreFC Bridals & More
+FC Bridals & MoreFC Bridals & More
+	such as username/password authentication for websites mirrored in this projectFC Bridals & MoreFC Bridals & More
+FC Bridals & MoreFC Bridals & MoreFC Bridals & MoreFC Bridals & More
+	do not share these files/folders if you want these information to remain prFC Bridals & MoreFC Bridals & MoreFC Bridals & MoreFC Bridals & More
+FC Bridals & MoreFC Bridals & MoreFC Bridals & MoreFC Bridals & More
+FC Bridals & MoreFC Bridals & MoreFC Bridals & MoreFC Bridals & More
+FC Bridals & MoreFC Bridals & MoreFC Bridals & MoreFC Bridals & More
+12:50:29	Warning: 	Retry after error -4 (Incorrect length (5832386 Bytes, 88FC Bridals & MoreeFC Bridals & More link https://duruthemes.com/demo/html/tailorand/video.mp4 (from httpFC Bridals & MorehFC Bridals & Moredemo/html/tailorand/tailorand-video/index.html)
+FC Bridals & MoreFC Bridals & MoreFC Bridals & MoreFC Bridals & More
+12:50:50	Warning: 	Retry after error -4 (Incorrect length (1343488 Bytes, 11FC Bridals & MorepFC Bridals & Moret link https://duruthemes.com/demo/html/tailorand/video2.mp4 (froFC Bridals & More/FC Bridals & Mores.com/demo/html/tailorand/stylist-video/index.html)
+FC Bridals & MoreFC Bridals & More
+12:50:50	Warning: 	Retry after error -4 (Incorrect length (1376256 Bytes, 11FC Bridals & Morepected)) at link https://duruthemes.com/demo/html/tailorand/video2.webm (FC Bridals & Mores://duruthemes.com/demo/html/tailorand/stylist-video/index.html)
+FC Bridals & MoreFC Bridals & More
+12:50:57	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/FC Bridals & More/tailorand-image/img/news/post1.jpg (from https://duruthemes.com/demo/htmlFC Bridals & Mored/tailorand-image/post.html)
+FC Bridals & MoreFC Bridals & More
+12:50:57	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/FC Bridals & More/tailorand-image/img/news/post2.jpg (from https://duruthemes.com/demo/html/taFC Bridals & Moreailorand-image/post.html)
+FC Bridals & MoreFC Bridals & More
+12:51:02	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/FC Bridals & More/tailorand-slider/img/news/post1.jpg (from https://duruthemes.com/demo/htFC Bridals & Moreand/tailorand-slider/post.html)
+FC Bridals & MoreFC Bridals & MoreFC Bridals & MoreFC Bridals & More
+12:51:02	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/FC Bridals & More/FC Bridals & More-slider/img/news/post2.jpg (from https://duruthemes.com/demo/html/tailorand/taFC Bridals & MorelFC Bridals & More.html)
+FC Bridals & MoreFC Bridals & MoreFC Bridals & MoreFC Bridals & More
+12:51:05	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/FC Bridals & More/FC Bridals & More-slideshow/img/news/post1.jpg (from https://duruthemes.com/demo/html/tailoranFC Bridals & MorenFC Bridals & Moreow/post.html)
+FC Bridals & MoreFC Bridals & More
+12:51:05	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/FC Bridals & More/tailorand-slideshow/img/news/post2.jpg (from https://duruthemes.com/demo/html/tailoraFC Bridals & Moreand-slideshow/post.html)
+FC Bridals & MoreFC Bridals & More
+12:51:09	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/FC Bridals & More/tailorand-video/img/news/post1.jpg (from https://duruthemes.com/demo/html/tailorand/FC Bridals & More-video/post.html)
+
+12:51:09	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/tailorand-video/img/news/post2.jpg (from https://duruthemes.com/demo/html/tailorand/tailorand-video/post.html)
+
+12:51:12	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-image/img/news/post1.jpg (from https://duruthemes.com/demo/html/tailorand/stylist-image/post.html)
+
+12:51:12	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-image/img/news/post2.jpg (from https://duruthemes.com/demo/html/tailorand/stylist-image/post.html)
+
+12:51:16	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-slider/img/news/post1.jpg (from https://duruthemes.com/demo/html/tailorand/stylist-slider/post.html)
+
+12:51:16	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-slider/img/news/post2.jpg (from https://duruthemes.com/demo/html/tailorand/stylist-slider/post.html)
+
+12:51:19	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-slideshow/img/news/post1.jpg (from https://duruthemes.com/demo/html/tailorand/stylist-slideshow/post.html)
+
+12:51:19	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-slideshow/img/news/post2.jpg (from https://duruthemes.com/demo/html/tailorand/stylist-slideshow/post.html)
+
+12:51:23	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-video/img/news/post1.jpg (from https://duruthemes.com/demo/html/tailorand/stylist-video/post.html)
+
+12:51:23	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-video/img/news/post2.jpg (from https://duruthemes.com/demo/html/tailorand/stylist-video/post.html)
+
+12:51:23	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/tailorand-image/css/plugins/owl.video.play.png (from https://duruthemes.com/demo/html/tailorand/tailorand-image/css/plugins/owl.carousel.min.css)
+
+12:51:23	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/tailorand-slider/css/plugins/owl.video.play.png (from https://duruthemes.com/demo/html/tailorand/tailorand-slider/css/plugins/owl.carousel.min.css)
+
+12:51:23	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/tailorand-slideshow/css/plugins/owl.video.play.png (from https://duruthemes.com/demo/html/tailorand/tailorand-slideshow/css/plugins/owl.carousel.min.css)
+
+12:51:24	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/tailorand-video/css/plugins/owl.video.play.png (from https://duruthemes.com/demo/html/tailorand/tailorand-video/css/plugins/owl.carousel.min.css)
+
+12:51:24	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-image/css/plugins/owl.video.play.png (from https://duruthemes.com/demo/html/tailorand/stylist-image/css/plugins/owl.carousel.min.css)
+
+12:51:25	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-slider/css/plugins/owl.video.play.png (from https://duruthemes.com/demo/html/tailorand/stylist-slider/css/plugins/owl.carousel.min.css)
+
+12:51:25	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-slideshow/css/plugins/owl.video.play.png (from https://duruthemes.com/demo/html/tailorand/stylist-slideshow/css/plugins/owl.carousel.min.css)
+
+12:51:26	Error: 	"Not Found" (404) at link https://duruthemes.com/demo/html/tailorand/stylist-video/css/plugins/owl.video.play.png (from https://duruthemes.com/demo/html/tailorand/stylist-video/css/plugins/owl.carousel.min.css)
+
+
+
+HTTrack Website Copier/3.49-2 mirror complete in 6 minutes 30 seconds : 857 links scanned, 829 files written (107375464 bytes overall) [95042825 bytes received at 243699 bytes/sec], 17223427 bytes transferred using HTTP compression in 378 files, ratio 26%, 19.0 requests per connection
+
+(24 errors, 3 warnings, 0 messages)
+
